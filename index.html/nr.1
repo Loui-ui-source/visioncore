@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SenseStick - Smart Tech</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Helvetica Neue',sans-serif;scroll-behavior:smooth}
+body{background:linear-gradient(135deg,#0f1117,#1b1d26,#1f2330);color:#fff;overflow-x:hidden}
+
+#bg{
+position:fixed;
+top:0;left:0;
+width:100%;height:100%;
+z-index:-1;
+background:linear-gradient(-45deg,#1f2330,#0f1117,#2b2f3a,#10121a);
+background-size:400% 400%;
+animation:gradientBG 25s ease infinite
+}
+
+@keyframes gradientBG{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+nav{
+width:100%;
+padding:20px 50px;
+position:fixed;
+top:0;left:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+backdrop-filter:blur(20px);
+background:rgba(255,255,255,.05)
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center
+}
+
+.hero h1{
+font-size:4rem;
+background:linear-gradient(90deg,#0ff,#ff0);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+padding:120px 60px
+}
+
+.card{
+background:rgba(255,255,255,.03);
+backdrop-filter:blur(25px);
+border-radius:25px;
+padding:30px;
+box-shadow:0 20px 60px rgba(0,0,0,.4);
+transition:.3s
+}
+
+.card:hover{transform:translateY(-15px)}
+
+.card img,.card iframe{
+width:100%;
+border-radius:15px
+}
+
+/* 🟡 Yellow Highlight for Photos */
+.card img.highlight{
+border:3px solid yellow;
+}
+
+/* 🟣 Purple Highlight for Videos */
+.card iframe.highlight{
+border:3px solid purple;
+}
+
+.contact{
+padding:100px 20px;
+text-align:center
+}
+
+footer{
+text-align:center;
+padding:50px 20px;
+color:#ccc
+}
+</style>
+</head>
+<body>
+
+<div id="bg"></div>
+
+<nav>
+<div class="logo">SenseStick</div>
+<div>
+<a href="#hero">Home</a>
+<a href="#cards">Features</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero" id="hero">
+<h1>SenseStick</h1>
+<p>Arduino-powered intelligent mobility technology.</p>
+</section>
+
+<section class="cards" id="cards">
+
+<div class="card">
+<img src="https://via.placeholder.com/400x250" class="highlight">
+<h3>Smart Sensor</h3>
+</div>
+
+<div class="card">
+<!-- 🟣 YouTube Video Embed -->
+<iframe class="highlight" width="100%" height="250"
+src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+title="YouTube video player" frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen></iframe>
+<h3>Audio Feedback</h3>
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Information</h2>
+<p>Email: sallaluis4@gmail.com</p>
+<p>Phone: +355 69 3076658</p>
+<p>Location: Tirane/Albania</p>
+</section>
+
+<footer>
+© 2026 SenseStick. All Rights Reserved.
+</footer>
+
+</body>
+</html>
